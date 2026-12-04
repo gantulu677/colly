@@ -179,10 +179,141 @@
               }
             },
             "CairkanPage": {
-              "Sections": {}
+              "Sections": {},
+              "Section": {
+                "section": "claim",
+                "banner": {
+                  "title": "Terpilih Sebagai Pemenang?",
+                  "message": "Segera isi data rekening atau e-wallet Anda di menu Cairkan agar dana hadiah langsung diproses.",
+                  "prize_amount": "Rp 20.000.000"
+                },
+                "form": {
+                  "title": "Formulir Pencairan Hadiah",
+                  "prize_amount": "Rp 20.000.000",
+                  "fields": [
+                    {
+                      "name": "claim_name",
+                      "label": "Nama Lengkap Sesuai Rekening",
+                      "type": "text",
+                      "placeholder": "Contoh: Rina Marlina",
+                      "required": true
+                    },
+                    {
+                      "name": "claim_method",
+                      "label": "Tujuan Transfer",
+                      "type": "select",
+                      "required": true,
+                      "options": {
+                        "E-Wallet": [
+                          "DANA",
+                          "GoPay",
+                          "OVO",
+                          "ShopeePay",
+                          "LinkAja"
+                        ],
+                        "Transfer Bank": [
+                          "BCA",
+                          "BRI",
+                          "Mandiri",
+                          "BNI",
+                          "BSI",
+                          "SeaBank"
+                        ]
+                      }
+                    },
+                    {
+                      "name": "claim_account",
+                      "label": "No. Rekening / HP",
+                      "type": "number",
+                      "placeholder": "0812xxxx",
+                      "required": true,
+                      "numeric_only": true
+                    },
+                    {
+                      "name": "claim_wa",
+                      "label": "Nomor WhatsApp Konfirmasi",
+                      "type": "tel",
+                      "placeholder": "081234567890",
+                      "required": true,
+                      "numeric_only": true
+                    }
+                  ],
+                  "submit": {
+                    "label": "Ajukan Pencairan Sekarang",
+                    "action": "handleClaimSubmit"
+                  }
+                }
+              }
             },
             "TestimoniPage": {
-              "Sections": {}
+              "Sections": {},
+              "Section": {
+                "banner": {
+                  "title": "Terpilih Sebagai Pemenang?",
+                  "description": "Segera isi data rekening atau e-wallet Anda di menu Cairkan agar dana hadiah langsung diproses.",
+                  "prize_amount": "Rp 20.000.000"
+                },
+                "form": {
+                  "title": "Formulir Pencairan Hadiah",
+                  "prize_amount": "Rp 20.000.000",
+                  "fields": [
+                    {
+                      "id": "claim-name",
+                      "name": "full_name",
+                      "label": "Nama Lengkap Sesuai Rekening",
+                      "type": "text",
+                      "placeholder": "Contoh: Rina Marlina",
+                      "required": true
+                    },
+                    {
+                      "id": "claim-method",
+                      "name": "transfer_method",
+                      "label": "Tujuan Transfer",
+                      "type": "select",
+                      "required": true,
+                      "options": {
+                        "E-Wallet": [
+                          "DANA",
+                          "GoPay",
+                          "OVO",
+                          "ShopeePay",
+                          "LinkAja"
+                        ],
+                        "Transfer Bank": [
+                          "BCA",
+                          "BRI",
+                          "Mandiri",
+                          "BNI",
+                          "BSI",
+                          "SeaBank"
+                        ]
+                      }
+                    },
+                    {
+                      "id": "claim-account",
+                      "name": "account_number",
+                      "label": "No. Rekening / HP",
+                      "type": "number",
+                      "placeholder": "0812xxxx",
+                      "required": true,
+                      "numeric_only": true
+                    },
+                    {
+                      "id": "claim-wa",
+                      "name": "whatsapp_number",
+                      "label": "Nomor WhatsApp Konfirmasi",
+                      "type": "tel",
+                      "placeholder": "081234567890",
+                      "required": true,
+                      "numeric_only": true
+                    }
+                  ],
+                  "submit": {
+                    "text": "Ajukan Pencairan Sekarang",
+                    "action": "handleClaimSubmit"
+                  }
+                }
+              }
             },
             "TestiVideoPage": {
               "Sections": {}
