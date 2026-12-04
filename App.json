@@ -1,8 +1,9 @@
 
 {
-  "version": "2.5",
+  "version": "2.6",
   "App": {
     "Name": "Giveaway Willie Salim",
+    "Framework": "React",
     "Layout": {
       "display": "flex",
       "flex": "column",
