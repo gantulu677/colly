@@ -1,0 +1,122 @@
+
+{
+  "version": "2.5",
+  "App": {
+    "Name": "Giveaway Willie Salim",
+    "Layout": {
+      "display": "flex",
+      "flex": "column",
+      "width": "100%",
+      "maxWidth": "500px",
+      "minHeight": "100%",
+      "margin": "0 auto"
+    },
+    "Screens": {
+      "SplashScreen": {
+        "Header": {
+          "rightBadge": {
+            "text": "100% Tanpa Potongan"
+          }
+        },
+        "Content": {
+          "flex": 1,
+          "Section": {
+            "total": {},
+            "countBar": {},
+            "pencairanCard": {
+              "hariIni": {
+                "jumlahCair": {},
+                "jumlahBelumCair": {}
+              }
+            }
+          }
+        },
+        "BottomAction": {
+          "components": {
+            "Masuk": {
+              "type": "button"
+            }
+          }
+        }
+      },
+      "LoginScreen": {
+        "Header": {},
+        "Content": {
+          "flex": 1,
+          "scrollable": true,
+          "components": {
+            "Phone": {
+              "type": "input",
+              "inputType": "tel",
+              "required": true
+            }
+          }
+        },
+        "BottomAction": {
+          "components": {
+            "Masuk": {
+              "type": "button"
+            }
+          }
+        }
+      },
+      "AppScreen": {
+        "Header": {
+          "components": {
+            "Logo": {},
+            "notificationBtn": {
+              "type": "button"
+            },
+            "profileBtn": {
+              "type": "button",
+              "page": "ProfilePage"
+            }
+          }
+        },
+        "Content": {
+          "flex": 1,
+          "scrollable": true,
+          "Pages": {
+            "DashboardPage": {
+              "Sections": {}
+            },
+            "CairkanPage": {
+              "Sections": {}
+            },
+            "TestimoniPage": {
+              "Sections": {}
+            },
+            "TestiVideoPage": {
+              "Sections": {}
+            },
+            "ProfilePage": {
+              "Sections": {}
+            }
+          }
+        },
+        "BottomNav": {
+          "DashboardBtn": {
+            "type": "button",
+            "page": "DashboardPage"
+          },
+          "cairkanBtn": {
+            "type": "button",
+            "page": "CairkanPage"
+          },
+          "TesimoniBtn": {
+            "type": "button",
+            "page": "TestimoniPage"
+          },
+          "TestimoniVideoBtn": {
+            "type": "button",
+            "page": "TestiVideoPage"
+          }
+        }
+      },
+      "StandaloneScreen": {}
+    },
+    "Overlay": {
+      "BottomSheet": {}
+    }
+  }
+}
