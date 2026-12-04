@@ -31,22 +31,12 @@
     #app-shell {
       height: 100%;
       min-height: 100%;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
     }
 
-    #screen-splash {
-      min-height: 100%;
-    }
-
+    #screen-splash,
     #screen-login,
     #screen-app {
-      flex: 1 1 0%;
-      min-height: 0;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
+      min-height: 100%;
     }
     @keyframes fadeIn {
       from { opacity: 0; transform: translate(-50%, -10px); }
@@ -183,7 +173,7 @@
     <!-- ====================================================================
          SCREEN 2: LOGIN SCREEN
          ==================================================================== -->
-    <div id="screen-login" class="hidden flex-1 flex flex-col min-h-0 bg-slate-50">
+    <div id="screen-login" class="hidden flex-1 flex flex-col min-h-full bg-slate-50">
       <!-- Header -->
       <header class="p-5 flex items-center justify-between bg-white border-b border-slate-100">
         <button
@@ -199,8 +189,8 @@
       </header>
 
       <!-- Scrollable Content -->
-      <form id="login-form" class="flex-1 min-h-0 flex flex-col">
-        <div class="flex-1 min-h-0 overflow-y-auto overscroll-contain p-6 space-y-6">
+      <form id="login-form" class="flex-1 flex flex-col">
+        <div class="flex-1 overflow-y-auto p-6 space-y-6">
           <div class="w-16 h-16 rounded-3xl bg-gradient-to-br from-amber-400 to-yellow-600 flex items-center justify-center text-slate-950 shadow-lg shadow-amber-500/20">
             <i data-lucide="phone" class="w-8 h-8"></i>
           </div>
@@ -259,7 +249,7 @@
     <!-- ====================================================================
          SCREEN 3: APP SCREEN (Dashboard, Cairkan, Testimoni, Video, Profile)
          ==================================================================== -->
-    <div id="screen-app" class="hidden flex-1 flex flex-col min-h-0 bg-slate-50">
+    <div id="screen-app" class="hidden flex-1 flex flex-col min-h-full bg-slate-50">
       <!-- App Header: Logo, notificationBtn, profileBtn -->
       <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/70 px-4 py-3.5 flex items-center justify-between">
         <button
@@ -303,7 +293,7 @@
       </header>
 
       <!-- Scrollable Main Content -->
-      <main class="flex-1 min-h-0 overflow-y-auto overscroll-contain px-4 pt-4 pb-28 space-y-5">
+      <main class="flex-1 overflow-y-auto px-4 pt-4 pb-28 space-y-5">
 
         <!-- ==============================================================
              PAGE 1: DASHBOARD PAGE
