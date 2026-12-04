@@ -316,7 +316,78 @@
               }
             },
             "TestiVideoPage": {
-              "Sections": {}
+              "Sections": {},
+              "Section": {
+                "section": "testivideo",
+                "title": "Galeri Testi Video Resmi",
+                "description": "Rekaman video pemenang",
+                "total_video": 4,
+                "filters": [
+                  "ALL",
+                  "REAKSI",
+                  "MUTASI"
+                ],
+                "form": {
+                  "fields": [
+                    "winner_name",
+                    "location",
+                    "category",
+                    "amount",
+                    "video_file",
+                    "caption"
+                  ],
+                  "categories": [
+                    "REAKSI",
+                    "MUTASI"
+                  ]
+                },
+                "videos": [
+                  {
+                    "id": "VID-01",
+                    "name": "Rina Marlina",
+                    "location": "Makassar",
+                    "method": "DANA",
+                    "category": "REAKSI",
+                    "duration": "00:42",
+                    "amount": "Rp 20.000.000",
+                    "date": "03 Des 2026",
+                    "caption": "Alhamdulillah dana DANA sudah masuk."
+                  },
+                  {
+                    "id": "VID-02",
+                    "name": "Dimas Pratama",
+                    "location": "Jakarta Selatan",
+                    "method": "BCA",
+                    "category": "MUTASI",
+                    "duration": "00:35",
+                    "amount": "Rp 20.000.000",
+                    "date": "02 Des 2026",
+                    "caption": "Bukti mutasi m-Banking BCA."
+                  },
+                  {
+                    "id": "VID-03",
+                    "name": "Siti Nurhaliza",
+                    "location": "Surabaya",
+                    "method": "BRI",
+                    "category": "REAKSI",
+                    "duration": "00:58",
+                    "amount": "Rp 20.000.000",
+                    "date": "02 Des 2026",
+                    "caption": "Terima kasih, dana hadiah sudah diterima."
+                  },
+                  {
+                    "id": "VID-04",
+                    "name": "Fajar Hidayat",
+                    "location": "Bandung",
+                    "method": "GoPay",
+                    "category": "MUTASI",
+                    "duration": "00:29",
+                    "amount": "Rp 20.000.000",
+                    "date": "01 Des 2026",
+                    "caption": "Bukti riwayat transaksi GoPay."
+                  }
+                ]
+              }
             },
             "ProfilePage": {
               "Sections": {}
