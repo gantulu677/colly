@@ -1,4 +1,3 @@
-
 {
   "version": "2.6",
   "App": {
@@ -79,7 +78,100 @@
           "scrollable": true,
           "Pages": {
             "DashboardPage": {
-              "Sections": {}
+              "Sections": {
+                "TotalBalanceSection": {
+                  "TotalBalance": 200000000,
+                  "Badge": "100% Tanpa Potongan",
+                  "Progress": 50,
+                  "Disbursed": 100000000,
+                  "Remaining": 100000000,
+                  "Action": {
+                    "label": "Tarik Dana Hadiah",
+                    "page": "CairkanPage"
+                  }
+                },
+                "WinnerAnnouncementSection": {
+                  "Badge": "Bukti Penerima Resmi",
+                  "Quota": 10,
+                  "Title": "Bukti yang sudah menerima hadiah dari kami",
+                  "Description": "Hanya 10 orang tercepat yang kami cari untuk menerima bantuan dari kami."
+                },
+                "WinnerInfoBannerSection": {
+                  "Title": "Terpilih Sebagai Pemenang?",
+                  "Description": "Segera isi data rekening atau e-wallet Anda di menu Cairkan.",
+                  "PrizeAmount": 20000000,
+                  "page": "CairkanPage"
+                },
+                "DisbursementHistorySection": {
+                  "Title": "Riwayat Pencairan Terbaru",
+                  "TotalTransactions": 6,
+                  "Search": {
+                    "type": "input",
+                    "placeholder": "Cari nama pemenang, bank, atau nomor resi"
+                  },
+                  "Transactions": [
+                    {
+                      "Name": "Nurul Aisyah",
+                      "Method": "DANA",
+                      "Account": "6677",
+                      "Date": "04 Des 2026",
+                      "Receipt": "TRX-849208",
+                      "Amount": 20000000,
+                      "Status": "Cair",
+                      "Action": "openReceiptModal"
+                    },
+                    {
+                      "Name": "Rina Marlina",
+                      "Method": "DANA",
+                      "Account": "7890",
+                      "Date": "03 Des 2026",
+                      "Receipt": "TRX-849207",
+                      "Amount": 20000000,
+                      "Status": "Cair",
+                      "Action": "openReceiptModal"
+                    },
+                    {
+                      "Name": "Dimas Pratama",
+                      "Method": "BCA",
+                      "Account": "2311",
+                      "Date": "02 Des 2026",
+                      "Receipt": "TRX-849206",
+                      "Amount": 20000000,
+                      "Status": "Cair",
+                      "Action": "openReceiptModal"
+                    },
+                    {
+                      "Name": "Siti Nurhaliza",
+                      "Method": "BRI",
+                      "Account": "9821",
+                      "Date": "02 Des 2026",
+                      "Receipt": "TRX-849205",
+                      "Amount": 20000000,
+                      "Status": "Cair",
+                      "Action": "openReceiptModal"
+                    },
+                    {
+                      "Name": "Fajar Hidayat",
+                      "Method": "GoPay",
+                      "Account": "3344",
+                      "Date": "01 Des 2026",
+                      "Receipt": "TRX-849204",
+                      "Amount": 20000000,
+                      "Status": "Cair",
+                      "Action": "openReceiptModal"
+                    },
+                    {
+                      "Name": "Hendra Wijaya",
+                      "Method": "ShopeePay",
+                      "Account": "3322",
+                      "Date": "04 Des 2026",
+                      "Receipt": "TRX-849201",
+                      "Amount": 20000000,
+                      "Status": "Diproses Admin"
+                    }
+                  ]
+                }
+              }
             },
             "CairkanPage": {
               "Sections": {}
